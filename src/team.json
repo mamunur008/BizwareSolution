@@ -1,0 +1,207 @@
+[
+  {
+    "id": "mamun",
+    "name": "Md. Mamunur Rashid",
+    "role": "Head of Technology & Engineering",
+    "category": "Leadership",
+    "level": "feature",
+    "summary": "A hands-on technology leader with more than 24 years of experience in enterprise application engineering, software architecture and product delivery.",
+    "details": [
+      "Architects and develops C#/.NET platforms, distributed services, APIs and complex enterprise applications while leading technical decisions, debugging and code review.",
+      "Experience spans microservices, event-driven workflows, gRPC, SignalR, Azure, Docker, Kubernetes, APISIX, Keycloak and CI/CD.",
+      "Has contributed to enterprise platforms serving more than 200 organizations and large-scale document processing and indexing solutions.",
+      "Combines engineering leadership and mentoring with direct involvement in implementation, production reliability and system modernization."
+    ],
+    "skills": [
+      "C# / ASP.NET Core",
+      "Microservices",
+      "Azure & Kubernetes",
+      "Solution Architecture",
+      "Engineering Leadership"
+    ],
+    "website": "https://mamun-rashid.netlify.app/",
+    "photo": "/assets/team/mamun.webp"
+  },
+  {
+    "id": "fahmina",
+    "name": "Fahmina Huda",
+    "role": "Principal Database & BI Engineer",
+    "category": "Data Leadership",
+    "level": "feature",
+    "summary": "Principal data engineer and architect with over 15 years of experience in data warehousing, enterprise analytics and business intelligence.",
+    "details": [
+      "Designs data architectures, optimized SQL pipelines, transformation processes, reporting structures and business-rule automation.",
+      "Her background covers SQL Server, Snowflake, BigQuery, dbt, Airflow, PySpark, AWS, GCP and modern analytics tooling.",
+      "Previously helped scale an analytics warehouse supporting approximately 90% of organizational teams and automated billing workflows that eliminated around 80 manual hours each month.",
+      "Works across performance optimization, contract and eligibility processing, data governance, and dependable operational reporting."
+    ],
+    "skills": [
+      "SQL Server & Performance",
+      "Data Warehousing",
+      "ETL / ELT",
+      "Cloud Data Platforms",
+      "Business Intelligence"
+    ],
+    "photo": "/assets/team/fahmina.webp"
+  },
+  {
+    "id": "mahmudul",
+    "name": "Md. Mahmudul Hasan",
+    "role": "Principal Data Engineer & Analyst",
+    "category": "Data Leadership",
+    "level": "feature",
+    "summary": "Data engineering and BI professional with approximately 12 years of experience across warehousing, integration, reporting and technical delivery.",
+    "details": [
+      "Specializes in SQL development, data integration, ETL workflows, database performance, testing and complex data analysis.",
+      "Experienced with Microsoft SQL Server, SSIS, SSAS, SSRS and reporting-focused systems used for operational and management insight.",
+      "Coordinates technical delivery, clarifies requirements with stakeholders and supports data quality, reporting and reconciliation efforts.",
+      "Mentors analysts and engineers and combines hands-on technical work with cross-team communication and delivery coordination."
+    ],
+    "skills": [
+      "T-SQL",
+      "SSIS / SSRS",
+      "Data Warehousing",
+      "Reporting",
+      "Team Coordination"
+    ],
+    "photo": "/assets/team/mahmudul.webp"
+  },
+  {
+    "id": "adnan",
+    "name": "Adnan Rahman",
+    "role": "Senior Data Analyst",
+    "category": "Data & Analytics",
+    "level": "feature",
+    "summary": "Senior data analyst focused on making complex enterprise datasets accurate, explainable and useful to business teams.",
+    "details": [
+      "Works on master data cleansing, rectification, deduplication and SQL-based matching and reconciliation.",
+      "Investigates data quality exceptions and root causes, validating records and coordinating corrections for unmatched or inconsistent datasets.",
+      "Uses SQL Server, Excel, Power BI and Python to support reporting, analysis and operational decisions.",
+      "Brings a business and finance background to data storytelling, stakeholder communication and process improvement."
+    ],
+    "skills": [
+      "SQL & Data Reconciliation",
+      "Master Data Quality",
+      "Power BI",
+      "Python",
+      "Data Investigation"
+    ],
+    "photo": "/assets/team/adnan.webp"
+  },
+  {
+    "id": "tarikul",
+    "name": "Tarafder Tarikul Islam",
+    "role": "Senior Data Analyst",
+    "category": "Data & Analytics",
+    "level": "feature",
+    "summary": "Data and business analyst working at the intersection of SQL analysis, data cleansing, reporting and practical operational insight.",
+    "details": [
+      "Develops SQL queries, datasets and Excel-based performance reporting to answer business questions and identify trends.",
+      "Supports business requirement gathering, data validation, migration reconciliation and quality control across workflows.",
+      "Uses SQL, Power BI, Python and ETL concepts to translate complex source data into organized, decision-ready information.",
+      "Has experience with operational systems support and cross-functional collaboration, with a focus on improving data accuracy and consistency."
+    ],
+    "skills": [
+      "SQL / T-SQL",
+      "Data Validation",
+      "Power BI",
+      "ETL",
+      "Business Analysis"
+    ],
+    "website": "https://tarafder-tarikul-islam.netlify.app/",
+    "photo": "/assets/team/tarikul.webp"
+  },
+  {
+    "id": "rifat",
+    "name": "Md. Rokibul Hasnat Rifat",
+    "role": "Data Analyst",
+    "category": "Data & Analytics",
+    "level": "compact",
+    "summary": "Supports enterprise data cleansing, record matching and quality assurance, helping maintain consistency in structured business datasets.",
+    "details": [
+      "Contributes to verification and exception-oriented data processing."
+    ],
+    "skills": [
+      "Data Validation",
+      "Matching",
+      "Quality Control"
+    ],
+    "photo": "/assets/team/rifat.webp"
+  },
+  {
+    "id": "shahariar",
+    "name": "S M Shahariar",
+    "role": "Data Analyst",
+    "category": "Data & Analytics",
+    "level": "compact",
+    "summary": "Works with enterprise datasets to support structured analysis, data preparation and ongoing master data quality activities.",
+    "details": [
+      "Supports review and organization of business data."
+    ],
+    "skills": [
+      "Data Analysis",
+      "Data Quality",
+      "Review"
+    ],
+    "photo": "/assets/team/shahariar.webp"
+  },
+  {
+    "id": "ashikul",
+    "name": "Ashikul Islam",
+    "role": "Data Analyst",
+    "category": "Data & Analytics",
+    "level": "compact",
+    "summary": "Supports data validation, matching and careful exception review within enterprise data management workflows.",
+    "details": [
+      "Contributes to consistent, dependable data processing."
+    ],
+    "skills": [
+      "Record Matching",
+      "Validation",
+      "Data Cleansing"
+    ],
+    "photo": "/assets/team/ashikul.webp"
+  },
+  {
+    "id": "sabbir",
+    "name": "Sabbir Ahmed",
+    "role": "Software Engineer",
+    "category": "Engineering",
+    "level": "compact",
+    "summary": "Works on software development and engineering tasks that support data-driven applications and automation.",
+    "details": [],
+    "skills": [
+      "Software Development",
+      "Automation"
+    ],
+    "photo": "/assets/team/sabbir.webp"
+  },
+  {
+    "id": "rohan",
+    "name": "Md. Rohan Bin Rifat",
+    "role": "Software Engineer",
+    "category": "Engineering",
+    "level": "compact",
+    "summary": "Contributes to application development, technical implementation and engineering delivery.",
+    "details": [],
+    "skills": [
+      "Application Development",
+      "Engineering"
+    ],
+    "photo": "/assets/team/rohan.webp"
+  },
+  {
+    "id": "ariful",
+    "name": "Tarafder Ariful Islam",
+    "role": "Data Analyst",
+    "category": "Data & Analytics",
+    "level": "compact",
+    "summary": "Supports data analysis, data quality and operational processing for structured enterprise workflows.",
+    "details": [],
+    "skills": [
+      "Data Analysis",
+      "Validation"
+    ],
+    "photo": "/assets/team/ariful.webp"
+  }
+]

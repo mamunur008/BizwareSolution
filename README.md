@@ -1,19 +1,41 @@
-# Bizware Solution website
+# Bizware Solutions — Vue 3 corporate website
 
-A static, responsive, company website with enterprise-tech dark styling, optional light mode, SalesTrace showcase, six services, data engineering capabilities, leadership and Netlify contact form.
+Built with Vue 3, Vite, the original Bizware navy/purple visual design and team photographs provided by the user.
 
-## Preview locally
+## Local development
 
-From this folder, run `python -m http.server 8000`, then open http://localhost:8000 . No build or npm install is required.
+```bash
+npm ci
+npm run dev
+```
 
-## Deploy to Netlify
+## Production
 
-Drag this **entire folder** into a new Netlify project's manual deployment area, or commit the contents to a dedicated Git repository connected to Netlify. Ensure form detection is enabled. Configure form submission notification email in Netlify's Forms settings. Test submissions on the deployed site.
+```bash
+npm run build
+```
 
-## Edit
-- `index.html`: company copy, services, SalesTrace, leadership, address and form
-- `style.css`: dark/light design, layout and responsiveness
-- `script.js`: theme, navigation, animation and form submission
-- `assets/habib-tarafder.png`: supplied leadership photograph
+Upload `dist/` to Netlify for manual deployments, **or** connect the repository to Netlify with:
 
-No client identities, historical employer names, fabricated metrics or unverified contact details are included. The illustrated product mockup is labeled as a concept, not a screenshot.
+- Base directory: repository root (empty)
+- Build command: `npm run build`
+- Publish directory: `dist`
+- Node.js: 22
+
+The included `netlify.toml` handles the build. Do **not** use the old static-site publish directory `.` for this Vue version.
+
+## Content and images
+
+- Team biographies, categories, links, skills: `src/team.json`
+- Team section markup: `src/App.vue`
+- Site styling: `src/style.css`
+- Staff photos: `public/assets/team/*.webp`
+- Other artwork: `public/assets/`
+
+Job titles come from the supplied ID card images. The longer profiles for Mamun, Fahmina, Mahmudul, Adnan and Tarikul are based on the supplied CVs. Brief descriptions for other people are conservative and should be approved before public release. Historic employer/client names, private contact information, blood group and identification numbers are excluded.
+
+## Contact form
+
+The visible form submits to the Netlify Forms endpoint. A separate, hidden form definition in `index.html` allows Netlify to detect the fields when building the Vue app. In Netlify > Forms enable form detection and redeploy. In Forms > Submission notifications add the intended email recipient your chosen authorized notification address (Netlify may require that person to be an active Netlify team member). Test form submissions on the deployed site. Notification email is configured in the Netlify UI, not through frontend JavaScript.
+
+This project does not claim to have deployed to your GitHub or Netlify account.
