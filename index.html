@@ -1,3 +1,41 @@
-<!doctype html><html lang="en" data-theme="dark"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="theme-color" content="#070b1b"/><meta name="description" content="Bizware Solutions — enterprise software, data engineering, master data management and intelligent analytics, Dhaka, Bangladesh."/><title>Bizware Solutions | Enterprise Software & Data Intelligence</title><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"/><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"/></head><body><div id="app"></div>
-<form name="bizware-enquiry" data-netlify="true" netlify-honeypot="bot-field" method="POST" style="display:none" hidden aria-hidden="true"><input name="form-name" value="bizware-enquiry"/><input name="bot-field"/><input name="name"/><input name="email" type="email"/><input name="organization"/><select name="service"><option>Enterprise Software Development</option></select><textarea name="message"></textarea></form>
-<script type="module" src="/src/main.js"></script></body></html>
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070b1b" />
+    <meta name="description" content="Bizware Solutions — enterprise software, data engineering, master data management and intelligent analytics, Dhaka, Bangladesh." />
+    <title>Bizware Solutions | Enterprise Software & Data Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <form name="bizware-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="bizware-enquiry" />
+      <input type="hidden" name="subject" value="New Bizware Solution website enquiry" />
+      <input type="text" name="bot-field" />
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="organization" />
+
+      <select name="service">
+        <option value="">Select an area</option>
+        <option>Enterprise Software Development</option>
+        <option>Master Data Management</option>
+        <option>Data Integration &amp; ETL</option>
+        <option>SalesTrace</option>
+        <option>Analytics &amp; Business Intelligence</option>
+        <option>Workflow Automation</option>
+        <option>Other</option>
+      </select>
+
+      <textarea name="message"></textarea>
+    </form>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
